@@ -6,10 +6,6 @@
   "dependencies": {
     "express": "^4.18.2"
   },
-  "devDependencies": {
-    "eslint-config-standard": "^16.0.2",
-    "eslint-plugin-html": "^6.1.2"
-  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
